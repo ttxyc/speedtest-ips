@@ -1,14 +1,32 @@
 [
   {
-    "ip": "172.64.229.35",
+    "ip": "172.64.144.176",
     "comment": "CF优选节点",
-    "speedMBps": 35.58,
-    "rawSpeed": "35.58MB/s"
+    "speedMBps": 65.75,
+    "rawSpeed": "65.75MB/s"
   },
   {
-    "ip": "172.64.229.154",
+    "ip": "172.64.147.67",
     "comment": "CF优选节点",
-    "speedMBps": 31.82,
-    "rawSpeed": "31.82MB/s"
+    "speedMBps": 59.91,
+    "rawSpeed": "59.91MB/s"
+  },
+  {
+    "ip": "172.64.146.0",
+    "comment": "CF节点",
+    "speedMBps": 57.45,
+    "rawSpeed": "57.45MB/s"
+  },
+  {
+    "ip": "172.64.148.21",
+    "comment": "CF节点",
+    "speedMBps": 56.91,
+    "rawSpeed": "56.91MB/s"
+  },
+  {
+    "ip": "104.18.46.146",
+    "comment": "CF节点",
+    "speedMBps": 56.83,
+    "rawSpeed": "56.83MB/s"
   }
 ]
