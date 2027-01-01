@@ -1,8 +1,8 @@
 [
   {
-    "ip": "172.64.229.118",
+    "ip": "172.64.229.254",
     "comment": "CF优选节点",
-    "speedMBps": 36.92,
-    "rawSpeed": "36.92MB/s"
+    "speedMBps": 78.22,
+    "rawSpeed": "78.22MB/s"
   }
 ]
